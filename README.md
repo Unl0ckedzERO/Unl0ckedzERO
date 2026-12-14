@@ -11,6 +11,8 @@ Lately that's meant building systems for research, experimenting with AI agents,
 - 🌎 Software for real-world business problems
 - ⚙️ Minecraft engineering and automated testing
 
+If you're curious about any of these, here's a [closer look at my projects and experiments](PROJECTS.md).
+
 Getting something to work and knowing that it actually works are two very different things. I'm interested in both.
 
 Most of my work is private for now. What I share here is the public edge of it. I'm hoping to share more and collaborate with other curious people as things progress.
