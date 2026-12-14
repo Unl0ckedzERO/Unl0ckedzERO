@@ -1,10 +1,18 @@
-- 👋 Hi, I’m @Unl0ckedzERO
-- 👀 I’m interested in the purpose of life.
-- 🌱 I’m currently learning python.
-- 💞️ I’m looking to collaborate on something in the future.
-- 📫 How to reach me: ausformmind@gmail.com
+# Hey, I'm Unl0ckedzERO 👋
 
-<!---
-Unl0ckedzERO/Unl0ckedzERO is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I work on projects that try to answer one question: where does AI actually hold up?
+
+Lately that's meant building systems for research, experimenting with AI agents, and finding ways to make the results easier to test and reproduce. Some of it is serious, some of it started with a random idea that got a little out of hand.
+
+## Currently experimenting with
+
+- 🤖 AI agents and how they can work together
+- 📈 Market research, simulations, and trading systems
+- 🌎 Software for real-world business problems
+- ⚙️ Minecraft engineering and automated testing
+
+Getting something to work and knowing that it actually works are two very different things. I'm interested in both.
+
+Most of my work is private for now. What I share here is the public edge of it. I'm hoping to share more and collaborate with other curious people as things progress.
+
+If you're a friend who's landed here, hey! 👋
