@@ -1,20 +1,34 @@
-# Hey, I'm Unl0ckedzERO 👋
+```text
+██╗   ██╗███████╗
+██║   ██║╚══███╔╝
+██║   ██║  ███╔╝
+██║   ██║ ███╔╝
+╚██████╔╝███████╗
+ ╚═════╝ ╚══════╝
 
-I work on projects that try to answer one question: where does AI actually hold up?
+ U N L 0 C K E D Z E R O
+```
 
-Lately that's meant building systems for research, experimenting with AI agents, and finding ways to make the results easier to test and reproduce. Some of it is serious, some of it started with a random idea that got a little out of hand.
+Hey! I'm curious about what AI can actually do, so I spend a lot of time building things and putting them to the test.
 
-## Currently experimenting with
+**Too many ideas. Not enough time.**
 
-- 🤖 AI agents and how they can work together
-- 📈 Market research, simulations, and trading systems
-- 🌎 Software for real-world business problems
-- ⚙️ Minecraft engineering and automated testing
+### `//` Currently exploring
 
-If you're curious about any of these, here's a [closer look at my projects and experiments](PROJECTS.md).
+<img src="assets/agents-ascii.svg" alt="○─●─○" width="54" height="19"> **AI & agents** — getting multiple AI systems to work together and check each other's work.
 
-Getting something to work and knowing that it actually works are two very different things. I'm interested in both.
+<img src="assets/markets-ascii.svg" alt="▁▃▂▅▇" width="54" height="19"> **Market research** — testing ideas, modeling risk, and separating signal from noise.
 
-Most of my work is private for now. What I share here is the public edge of it. I'm hoping to share more and collaborate with other curious people as things progress.
+<img src="assets/software-ascii.svg" alt="[ ]→[■]" width="74" height="19"> **Business & software** — turning real-world problems into useful tools.
 
-If you're a friend who's landed here, hey! 👋
+<img src="assets/redstone-ascii.svg" alt="─▷─◆─■" width="64" height="19"> **Redstone** — Minecraft engineering, automated testing, and an idea that got a little out of hand.
+
+**[Explore the projects ↗](PROJECTS.md)**
+
+### `//` How I work
+
+`BUILD → TEST → LEARN ↻` — Getting something to work and knowing that it actually works are two different things. I'm interested in both.
+
+Most of my work is private for now, but I'm looking forward to sharing more tools, experiments, and things others can build on.
+
+If you're a friend who found this, hey! <img src="assets/wave-ascii.svg" alt="o/" width="24" height="19">
