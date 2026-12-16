@@ -31,8 +31,4 @@ Hey! I'm curious about what AI can actually do, so I spend a lot of time buildin
 
 Most of my work is private for now, but I'm looking forward to sharing more tools, experiments, and things others can build on.
 
-If you're a friend who found this, hey! 👋
-
----
-
-`> END OF FILE? probably not._`
+If you're a friend who found this, hey! <img src="assets/wave-ascii.svg" alt="o/" width="24" height="19">
