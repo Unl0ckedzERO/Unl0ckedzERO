@@ -19,7 +19,7 @@ Hey! I'm curious about what AI can actually do, so I spend a lot of time buildin
 
 <img src="assets/markets-ascii.svg" alt="▁▃▂▅▇" width="54" height="19"> **Market research** — testing ideas, modeling risk, and separating signal from noise.
 
-`[ ]→[■]` **Business & software** — turning real-world problems into useful tools.
+<img src="assets/software-ascii.svg" alt="[ ]→[■]" width="74" height="19"> **Business & software** — turning real-world problems into useful tools.
 
 <img src="assets/redstone-ascii.svg" alt="─▷─◆─■" width="64" height="19"> **Redstone** — Minecraft engineering, automated testing, and an idea that got a little out of hand.
 
