@@ -1,5 +1,3 @@
-# Hey, I'm Unl0ckedzERO.
-
 ```text
 ██╗   ██╗███████╗
 ██║   ██║╚══███╔╝
@@ -11,60 +9,30 @@
  U N L 0 C K E D Z E R O
 ```
 
-I like exploring what's possible with AI, building things, and finding out whether they actually work.
+Hey! I'm curious about what AI can actually do, so I spend a lot of time building things and putting them to the test.
 
-Too many ideas. Not enough time.
+**Too many ideas. Not enough time.**
 
-## 01 / Active experiments
+### `//` Currently exploring
 
-```text
- AI SYSTEMS               MARKET RESEARCH
-     ●                       ╭╮    ╭─
-   ╱ │ ╲                 ╭───╯╰─╮╭─╯
-  ○  ○  ○              ──╯      ╰╯
-   ╲ │ ╱               ───────────────→
-     ●
+`○─●─○` **AI & agents** — getting multiple AI systems to work together and check each other's work.
 
- SOFTWARE                 REDSTONE
- ┌─────┐                      ◆
- │ idea├──┐                   │
- └─────┘  ▼               ──▷─┴─▷──■
-      ┌──────┐            ░░░░░░░░░░
-      │ build│            ▓▓▓▓▓▓▓▓▓▓
-      └──────┘
-```
+`▁▃▂▅▇` **Market research** — testing ideas, modeling risk, and separating signal from noise.
 
-**AI systems** — making agents work together and check each other's results.
+`[ ]→[■]` **Business & software** — turning real-world problems into useful tools.
 
-**Market research** — testing hypotheses, modeling risk, and questioning assumptions.
+`─▷─◆─■` **Redstone** — Minecraft engineering, automated testing, and an idea that got a little out of hand.
 
-**Business & software** — building tools for real-world problems.
+**[Explore the projects ↗](PROJECTS.md)**
 
-**Redstone** — an experiment in AI-assisted Minecraft engineering that got a little out of hand.
+### `//` How I work
 
-[Explore my projects & experiments →](PROJECTS.md)
+`BUILD → TEST → LEARN ↻` — Getting something to work and knowing that it actually works are two different things. I'm interested in both.
 
-## 02 / The approach
-
-```text
-      ┌───────────┐
-      ▼           │
-  BUILD → TEST → LEARN
-
-  working != proven
-```
-
-Getting something to work and knowing that it actually works are two different things. I'm interested in both.
-
-## 03 / What's next
-
-Most of my work is private for now. More tools, demos, and research notes will make their way here as they're ready.
+Most of my work is private for now, but I'm looking forward to sharing more tools, experiments, and things others can build on.
 
 If you're a friend who found this, hey! 👋
 
-```text
-─────────────────────────────────
- END OF FILE? probably not.    ▮
-```
+---
 
-[Original profile](README.md)
+`> END OF FILE? probably not._`
