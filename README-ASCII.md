@@ -1,17 +1,15 @@
 ```text
-██╗   ██╗███████╗
-██║   ██║╚══███╔╝
-██║   ██║  ███╔╝
-██║   ██║ ███╔╝
-╚██████╔╝███████╗
- ╚═════╝ ╚══════╝
-
- U N L 0 C K E D Z E R O
+                                         ┌────○────○
+  U N L 0 C K E D Z E R O                │
+                                    ?────●────○────○
+  research / engineering                 │
+  an ongoing experiment                  └────○────○
+  ───────────────────────────────────────────────────
 ```
 
 Hey! I'm curious about what AI can actually do, so I spend a lot of time building things and putting them to the test.
 
-**Too many ideas. Not enough time.**
+**One question usually leads to five more.**
 
 ### `//` Currently exploring
 
